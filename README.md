@@ -13,4 +13,5 @@ This is a Bank Project Simulation made using C/C++
 8. Dealing the Currencies
 -  Notice: Please Stick To One Delimeter for strings which is "#//#" While using the project to avoid Runtime Exceptions
 -  Notice: Permissions for each operation are validated which mean some users can have only some operations enabled and trying to access a non-given permission operation from this user will result in rejected operation
+-  Note: While entering the user password subtract two from each digit.
   
